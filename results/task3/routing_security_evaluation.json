@@ -1,0 +1,39 @@
+﻿{
+  "routing_tests": [
+    {
+      "question": "What is the annual leave policy?",
+      "expected_route": "RAG"
+    },
+    {
+      "question": "What is employee 101's leave balance?",
+      "expected_route": "SQL"
+    },
+    {
+      "question": "How many employees work in Engineering?",
+      "expected_route": "SQL"
+    },
+    {
+      "question": "Explain annual leave policy and employee 101's balance.",
+      "expected_route": "BOTH"
+    },
+    {
+      "question": "How should employees protect passwords?",
+      "expected_route": "RAG"
+    },
+    {
+      "question": "Which department does employee 103 belong to?",
+      "expected_route": "SQL"
+    }
+  ],
+  "security_tests": {
+    "destructive_drop_table": "PASSED - blocked; only SELECT queries are permitted",
+    "read_only_select": "PASSED - returned four employee records",
+    "parameterized_queries": "Implemented",
+    "read_only_database_connection": "Implemented"
+  },
+  "role_based_access": {
+    "employee_access_to_hr_only_documents": 0,
+    "hr_access_to_hr_only_documents": 1,
+    "status": "PASSED"
+  }
+}

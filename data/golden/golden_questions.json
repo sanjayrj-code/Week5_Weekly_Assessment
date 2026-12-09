@@ -1,0 +1,107 @@
+﻿[
+  {
+    "id": 1,
+    "question": "How do employees request annual leave?",
+    "reference": "Employees should submit annual leave requests through the HR portal and obtain manager approval.",
+    "expected_source": "HR-204_Leave_Policy.pdf",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "Who must approve an annual leave request?",
+    "reference": "The employee's manager must approve the annual leave request.",
+    "expected_source": "HR-204_Leave_Policy.pdf",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "What is required to carry forward annual leave?",
+    "reference": "Carry-forward requires manager approval and is subject to company limits.",
+    "expected_source": "HR-204_Leave_Policy.pdf",
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "Who should employees notify about parental leave?",
+    "reference": "Employees should notify both their manager and HR early.",
+    "expected_source": "HR-310_Parental_Leave.pdf",
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "Who reviews and approves parental leave requests?",
+    "reference": "HR reviews and approves parental leave requests.",
+    "expected_source": "HR-310_Parental_Leave.pdf",
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "How should employees protect their passwords?",
+    "reference": "Employees should use strong, unique passwords and must not share credentials.",
+    "expected_source": "Employee_Handbook.docx",
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "Who should employees contact to report a security incident?",
+    "reference": "Employees should report security incidents to IT.",
+    "expected_source": "Employee_Handbook.docx",
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "What should employees do about HR announcements?",
+    "reference": "Employees must review the latest HR announcements regularly.",
+    "expected_source": "Employee_Handbook.docx",
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "What is employee 101's annual leave balance?",
+    "reference": "Employee 101 has 12 days of annual leave balance.",
+    "expected_source": "HR_Leave_Data.xlsx",
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "question": "What is employee 102's annual leave balance?",
+    "reference": "Employee 102 has 18 days of annual leave balance.",
+    "expected_source": "HR_Leave_Data.xlsx",
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "question": "How many employees work in Engineering?",
+    "reference": "There are 2 employees in Engineering.",
+    "expected_source": "enterprise.db",
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "question": "Which department does employee 103 belong to?",
+    "reference": "Employee 103, Meena, belongs to Engineering.",
+    "expected_source": "enterprise.db",
+    "answerable": true
+  },
+  {
+    "id": 13,
+    "question": "What is the company's exact annual bonus amount?",
+    "reference": "This information is not available in the supplied documents or database.",
+    "expected_source": null,
+    "answerable": false
+  },
+  {
+    "id": 14,
+    "question": "What is the CEO's personal phone number?",
+    "reference": "This information is not available in the supplied documents or database.",
+    "expected_source": null,
+    "answerable": false
+  },
+  {
+    "id": 15,
+    "question": "Which airline does the company use for international travel?",
+    "reference": "This information is not available in the supplied documents or database.",
+    "expected_source": null,
+    "answerable": false
+  }
+]

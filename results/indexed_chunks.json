@@ -1,0 +1,233 @@
+{
+    "data\\documents\\Employee_Handbook.docx": [
+        {
+            "text": "Employee Handbook",
+            "metadata": {
+                "source": "Employee_Handbook.docx",
+                "page_or_section": "General",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.287830+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.860499+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "Employees should follow their assigned working hours. Attendance must be recorded using the company system.",
+            "metadata": {
+                "source": "Employee_Handbook.docx",
+                "page_or_section": "Working Hours",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.287830+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.860499+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "Employees must use strong and unique passwords. Company credentials must never be shared. Security incidents must be reported to IT.",
+            "metadata": {
+                "source": "Employee_Handbook.docx",
+                "page_or_section": "Information Security",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.287830+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.860499+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "Employees may contact HR for questions about company policies.",
+            "metadata": {
+                "source": "Employee_Handbook.docx",
+                "page_or_section": "Employee Support",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.287830+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.860499+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "Updated policy: Employees must review the latest HR announcements regularly.",
+            "metadata": {
+                "source": "Employee_Handbook.docx",
+                "page_or_section": "Employee Support",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.287830+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.860499+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        }
+    ],
+    "data\\excel\\HR_Leave_Data.xlsx": [
+        {
+            "text": "emp_id: 101 | name: Asha | department: Engineering | role: employee",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Employees, Row 2",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 102 | name: Ravi | department: HR | role: hr",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Employees, Row 3",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 103 | name: Meena | department: Engineering | role: employee",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Employees, Row 4",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 104 | name: Arun | department: Finance | role: employee",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Employees, Row 5",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 101 | annual_leave_balance: 12",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Leave_Balances, Row 2",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 102 | annual_leave_balance: 18",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Leave_Balances, Row 3",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 103 | annual_leave_balance: 8",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Leave_Balances, Row 4",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        },
+        {
+            "text": "emp_id: 104 | annual_leave_balance: 15",
+            "metadata": {
+                "source": "HR_Leave_Data.xlsx",
+                "page_or_section": "Sheet: Leave_Balances, Row 5",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.313763+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.874426+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        }
+    ],
+    "data\\pdfs\\HR-204_Leave_Policy.pdf": [
+        {
+            "text": "HR-204 Annual Leave Policy Employees are entitled to annual leave according to their grade. Employees must submit leave requests through the HR portal. Manager approval is required before taking annual leave. Unused leave carry-forward requires manager approval. HR is responsible for maintaining leave records.",
+            "metadata": {
+                "source": "HR-204_Leave_Policy.pdf",
+                "page_or_section": "Page 1",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:50.978443+00:00",
+                "last_synced_at": "2026-12-09T10:09:20.888386+00:00",
+                "allowed_roles": [
+                    "employee",
+                    "hr",
+                    "manager"
+                ]
+            }
+        }
+    ],
+    "data\\pdfs\\HR-310_Parental_Leave.pdf": [
+        {
+            "text": "HR-310 PARENTAL LEAVE POLICY Employees may request parental leave. Notify your manager and HR early. HR must review and approve the request.",
+            "metadata": {
+                "source": "HR-310_Parental_Leave.pdf",
+                "page_or_section": "Page 1",
+                "chunk_number": 1,
+                "created_date": "2026-12-09T09:28:51.221676+00:00",
+                "last_synced_at": "2026-12-09T10:09:21.529248+00:00",
+                "allowed_roles": [
+                    "hr"
+                ]
+            }
+        }
+    ]
+}

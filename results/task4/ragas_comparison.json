@@ -1,0 +1,28 @@
+{
+  "hybrid_rrf": {
+    "configuration": "hybrid_rrf",
+    "questions_evaluated": 15,
+    "metrics": {
+      "faithfulness": null,
+      "answer_relevancy": null
+    },
+    "missing_scores": {
+      "faithfulness": 15,
+      "answer_relevancy": 15
+    },
+    "status": "partial"
+  },
+  "hybrid_rrf_reranked": {
+    "configuration": "hybrid_rrf_reranked",
+    "questions_evaluated": 15,
+    "metrics": {
+      "faithfulness": null,
+      "answer_relevancy": null
+    },
+    "missing_scores": {
+      "faithfulness": 15,
+      "answer_relevancy": 15
+    },
+    "status": "partial"
+  }
+}

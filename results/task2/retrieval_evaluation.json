@@ -1,0 +1,465 @@
+{
+    "summary": {
+        "BM25": {
+            "hits": 8,
+            "total_questions": 10,
+            "hit_at_3": 0.8
+        },
+        "Vector": {
+            "hits": 10,
+            "total_questions": 10,
+            "hit_at_3": 1.0
+        },
+        "Hybrid_RRF": {
+            "hits": 10,
+            "total_questions": 10,
+            "hit_at_3": 1.0
+        },
+        "Hybrid_RRF_Reranked": {
+            "hits": 9,
+            "total_questions": 10,
+            "hit_at_3": 0.9
+        }
+    },
+    "details": [
+        {
+            "method": "BM25",
+            "question": "What is the annual leave policy?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "How do employees request annual leave?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "Who approves annual leave requests?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "What is the parental leave procedure?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR-310_Parental_Leave.pdf",
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "Who must be notified about parental leave?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR-310_Parental_Leave.pdf",
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "What are the employee working hours?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "How should employees protect their passwords?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "What is employee 101's annual leave balance?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 0
+        },
+        {
+            "method": "BM25",
+            "question": "Which department does employee 103 belong to?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "BM25",
+            "question": "What is the annual leave balance of employee 104?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 0
+        },
+        {
+            "method": "Vector",
+            "question": "What is the annual leave policy?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "How do employees request annual leave?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "Who approves annual leave requests?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "What is the parental leave procedure?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR-310_Parental_Leave.pdf",
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "Who must be notified about parental leave?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR-310_Parental_Leave.pdf",
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "What are the employee working hours?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "How should employees protect their passwords?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "What is employee 101's annual leave balance?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "Which department does employee 103 belong to?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Vector",
+            "question": "What is the annual leave balance of employee 104?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "What is the annual leave policy?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "How do employees request annual leave?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "HR_Leave_Data.xlsx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "Who approves annual leave requests?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "What is the parental leave procedure?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "Who must be notified about parental leave?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "HR_Leave_Data.xlsx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "What are the employee working hours?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "How should employees protect their passwords?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "HR_Leave_Data.xlsx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "What is employee 101's annual leave balance?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "Which department does employee 103 belong to?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF",
+            "question": "What is the annual leave balance of employee 104?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "What is the annual leave policy?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR_Leave_Data.xlsx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "How do employees request annual leave?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "Who approves annual leave requests?",
+            "expected_source": "HR-204_Leave_Policy.pdf",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "What is the parental leave procedure?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR-310_Parental_Leave.pdf",
+                "HR-204_Leave_Policy.pdf",
+                "HR_Leave_Data.xlsx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "Who must be notified about parental leave?",
+            "expected_source": "HR-310_Parental_Leave.pdf",
+            "retrieved_sources": [
+                "HR-310_Parental_Leave.pdf",
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "What are the employee working hours?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "How should employees protect their passwords?",
+            "expected_source": "Employee_Handbook.docx",
+            "retrieved_sources": [
+                "Employee_Handbook.docx",
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "What is employee 101's annual leave balance?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "HR_Leave_Data.xlsx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "Which department does employee 103 belong to?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR-204_Leave_Policy.pdf",
+                "Employee_Handbook.docx",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 0
+        },
+        {
+            "method": "Hybrid_RRF_Reranked",
+            "question": "What is the annual leave balance of employee 104?",
+            "expected_source": "HR_Leave_Data.xlsx",
+            "retrieved_sources": [
+                "HR_Leave_Data.xlsx",
+                "HR-204_Leave_Policy.pdf",
+                "HR-310_Parental_Leave.pdf"
+            ],
+            "hit_at_3": 1
+        }
+    ]
+}
